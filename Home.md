@@ -12,5 +12,5 @@ Borna Elez - [borna.elez@fer.hr](mailto:borna.elez@fer.hr)<br>
 Nikola Špehar - [nikola.spehar@fer.hr](mailto:nikola.spehar@fer.hr)<br>
 
 ### Nastavnik 
-Vlado Sruk
+Vlado Sruk<br>
 Alan Jović
