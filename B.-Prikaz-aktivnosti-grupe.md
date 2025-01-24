@@ -34,6 +34,27 @@
 - *Prisustvovali*: N. Čakija, B. Kučić, P. Rihtarec, E. Bradić, D. Požega, B. Elez, N. Špehar
 - *Teme sastanka*: Usavršavanje dodatne funkcionalnosti dodavanja članova u bazu podataka pomoću forme koja traži ime, mail, lozinku te ulogu
 
+### 8.sastanak
+- *Datum*: 12.12.2024.
+- *Prisustvovali*: N. Čakija, B. Kučić, P. Rihtarec, E. Bradić, D. Požega, B. Elez, N. Špehar
+- *Teme sastanaka*: Definirati daljnji tok projekta, podjela zadataka, razrada ideje dizajna sustava
+
+### 9.sastanak
+- *Datum*: N. Čakija, B. Kučić, P. Rihtarec, E. Bradić, D. Požega, B. Elez, N. Špehar
+- *Prisustvovali*: 18.12.2024.
+- *Teme sastanaka*: Usklađivanje slanja mail-a s novim uređenjem sastanka
+
+### 10.sastanak
+- *Datum*: 11.1.2025.
+- *Prisustvovali*: B. Kučić, P. Rihtarec
+- *Teme sastanaka*: Implementacija funkcionalnosti na temelju vanjske aplikacije
+
+### 11.sastanak
+- *Datum*: 21.1.2025.
+- *Prisustvovali*: N. Čakija, B. Kučić, P. Rihtarec, E. Bradić, D. Požega, B. Elez, N. Špehar
+- *Teme sastanaka*: Finaliziranje aplikacije
+
+
 # Plan rada
 - kreiranje baze podataka i modela korištenih u aplikaciji
 - definiranje svih putanja  WebApi-a
