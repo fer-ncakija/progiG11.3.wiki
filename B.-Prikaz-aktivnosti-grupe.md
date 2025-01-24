@@ -92,10 +92,10 @@
 | Dnevnik sastajanja            |             |                |            |         1      |        2    |               |      2      |
 | Zaključak i budući rad        |             |                |            |                |            |               |             |
 | Popis literature              |             |                |            |                |         1   |               |             |
-| Dizajn aplikacije             |             |                |      4     |       5       |            |      1         |             |
-| Izrada aplikacije             |       22    |       21       |      10      |        20      |           |  8             |      22     |
+| Dizajn aplikacije             |             |                |      6     |       5       |            |      1         |             |
+| Izrada aplikacije             |       22    |       21       |      15      |        20      |           |  8             |      22     |
 | Izrada login stranice         |             |                |            |        5       |            |               |             |
-| Izrada pocetne stranice       |             |                |      3      |                |            |      1         |             |
+| Izrada pocetne stranice       |             |                |      4      |                |            |      1         |             |
 | Izrada forme za dodavanje clanova       |             |                |        3     |                |            |       2        |             |
 | Izrada baze podataka          |      4       |        2       |            |                |            |               |             |
 | Spajanje s bazom podataka     |      2       |        3       |            |                |            |               |      1      |
