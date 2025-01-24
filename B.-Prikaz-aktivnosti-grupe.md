@@ -70,8 +70,8 @@
 
 | Aktivnost                     | Borna Kučić | Petar Rihtarec | Ema Bradić | Dorotea Požega | Borna Elez | Nikola Špehar | Nina Čakija |
 |-------------------------------|-------------|----------------|------------|----------------|------------|---------------|-------------|
-| Priprema i istraživanje za rad|     8       |         14      |       15   |       12       |     3      |      6         |     9       |
-| Upravljanje projektom         |             |                |            |                |            |               |     14      |
+| Priprema i istraživanje za rad|     8       |         14      |       15   |       12       |     3      |      6         |     10      |
+| Upravljanje projektom         |             |                |            |                |            |               |     18      |
 | Opis projektnog zadatka       |             |                |            |                |     4      |               |             |
 | Funkcionalni zahtjevi         |             |                |       1    |        1       |            |      1         |             |
 | Opis pojedinih obrazaca       |             |                |            |                |     3      |         2      |             |
@@ -85,15 +85,15 @@
 | Dijagram aktivnosti           |             |                |            |                |            |               |             |
 | Dijagram komponenti           |             |                |            |                |            |               |             |
 | Korištene tehnologije i alati |             |                |            |                |            |               |             |
-| Ispitivanje programskog rješenja |   2      |                |      1      |         1      |            |         1      |             |
+| Ispitivanje programskog rješenja |   2      |                |      1      |         1      |            |         1      |      2       |
 | Dijagram razmještaja          |             |                |            |                |            |               |             |
 | Upute za puštanje u pogon     |      1      |                |            |                |            |               |             |
 | Puštanje u pogon              |      3      |                |            |                |            |               |             |
-| Dnevnik sastajanja            |             |                |            |         1      |        1    |               |      1      |
+| Dnevnik sastajanja            |             |                |            |         1      |        1    |               |      2      |
 | Zaključak i budući rad        |             |                |            |                |            |               |             |
 | Popis literature              |             |                |            |                |            |               |             |
 | Dizajn aplikacije             |             |                |      4     |        2       |            |      1         |             |
-| Izrada aplikacije             |       15    |       21       |      10      |        10      |           |  8             |      14     |
+| Izrada aplikacije             |       15    |       21       |      10      |        10      |           |  8             |      22     |
 | Izrada login stranice         |             |                |            |        5       |            |               |             |
 | Izrada pocetne stranice       |             |                |      3      |                |            |      1         |             |
 | Izrada forme za dodavanje clanova       |             |                |        3     |                |            |       2        |             |
