@@ -73,7 +73,7 @@
 | Priprema i istraživanje za rad|     16       |         14      |       15   |       12       |     3      |      6         |     10      |
 | Upravljanje projektom         |             |                |            |                |            |               |     18      |
 | Opis projektnog zadatka       |             |                |            |                |     4      |               |             |
-| Funkcionalni zahtjevi         |             |                |       1    |        1       |     2       |      1         |             |
+| Funkcionalni zahtjevi         |             |                |       1    |        5       |     2       |      1         |             |
 | Opis pojedinih obrazaca       |             |                |            |                |     3      |         2      |             |
 | Dijagram obrazaca             |             |                |            |                |     3     |               |             |
 | Sekvencijski dijagrami        |             |                |            |                |     3      |         1.5      |             |
@@ -92,8 +92,8 @@
 | Dnevnik sastajanja            |             |                |            |         1      |        2    |               |      2      |
 | Zaključak i budući rad        |             |                |            |                |            |               |             |
 | Popis literature              |             |                |            |                |         1   |               |             |
-| Dizajn aplikacije             |             |                |      4     |        2       |            |      1         |             |
-| Izrada aplikacije             |       22    |       21       |      10      |        10      |           |  8             |      22     |
+| Dizajn aplikacije             |             |                |      4     |       5       |            |      1         |             |
+| Izrada aplikacije             |       22    |       21       |      10      |        20      |           |  8             |      22     |
 | Izrada login stranice         |             |                |            |        5       |            |               |             |
 | Izrada pocetne stranice       |             |                |      3      |                |            |      1         |             |
 | Izrada forme za dodavanje clanova       |             |                |        3     |                |            |       2        |             |
