@@ -78,14 +78,14 @@
 | Dijagram obrazaca             |             |                |            |                |     4      |               |             |
 | Sekvencijski dijagrami        |             |                |            |                |     3      |         1.5      |             |
 | Opis ostalih zahtjeva         |             |                |            |                |     2       |               |             |
-| Arhitektura i dizajn sustava  |     1       |       2        |            |                |     1       |               |      1      |
+| Arhitektura i dizajn sustava  |     1       |       2        |            |                |     1       |               |      3      |
 | Baza podataka                 |       1     |                |            |                |     3       |               |             |
 | Dijagram razreda              |             |                |            |                |     1       |        1.5       |             |
 | Dijagram stanja               |             |                |            |                |            |               |             |
 | Dijagram aktivnosti           |             |                |            |                |            |               |             |
 | Dijagram komponenti           |             |                |            |                |            |               |             |
 | Korištene tehnologije i alati |             |                |            |                |            |               |             |
-| Ispitivanje programskog rješenja |   2      |                |      1      |         1      |            |         1      |      2       |
+| Ispitivanje programskog rješenja |   2      |                |      1      |         1      |            |         1      |      3       |
 | Dijagram razmještaja          |             |                |            |                |            |               |             |
 | Upute za puštanje u pogon     |      1      |                |            |                |            |               |             |
 | Puštanje u pogon              |      3      |                |            |                |            |               |             |
