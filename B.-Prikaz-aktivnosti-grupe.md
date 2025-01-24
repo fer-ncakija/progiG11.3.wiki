@@ -72,14 +72,14 @@
 |-------------------------------|-------------|----------------|------------|----------------|------------|---------------|-------------|
 | Priprema i istraživanje za rad|     8       |         14      |       15   |       12       |     3      |      6         |     10      |
 | Upravljanje projektom         |             |                |            |                |            |               |     18      |
-| Opis projektnog zadatka       |             |                |            |                |     6      |               |             |
+| Opis projektnog zadatka       |             |                |            |                |     4      |               |             |
 | Funkcionalni zahtjevi         |             |                |       1    |        1       |     2       |      1         |             |
 | Opis pojedinih obrazaca       |             |                |            |                |     3      |         2      |             |
-| Dijagram obrazaca             |             |                |            |                |     4      |               |             |
+| Dijagram obrazaca             |             |                |            |                |     3     |               |             |
 | Sekvencijski dijagrami        |             |                |            |                |     3      |         1.5      |             |
-| Opis ostalih zahtjeva         |             |                |            |                |     4       |               |             |
+| Opis ostalih zahtjeva         |             |                |            |                |     3       |               |             |
 | Arhitektura i dizajn sustava  |     1       |       2        |            |                |     1       |               |      3      |
-| Baza podataka                 |       1     |                |            |                |     3       |               |             |
+| Baza podataka                 |       1     |                |            |                |            |               |             |
 | Dijagram razreda              |             |                |            |                |     2       |        1.5       |             |
 | Dijagram stanja               |             |                |            |                |          2  |               |             |
 | Dijagram aktivnosti           |             |                |            |                |         2   |               |             |
