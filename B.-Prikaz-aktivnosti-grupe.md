@@ -40,8 +40,8 @@
 - *Teme sastanaka*: Definirati daljnji tok projekta, podjela zadataka, razrada ideje dizajna sustava
 
 ### 9.sastanak
-- *Datum*: N. Čakija, B. Kučić, P. Rihtarec, E. Bradić, D. Požega, B. Elez, N. Špehar
-- *Prisustvovali*: 18.12.2024.
+- *Datum*: 18.12.2024.
+- *Prisustvovali*:  N. Čakija, B. Kučić, P. Rihtarec, E. Bradić, D. Požega, B. Elez, N. Špehar
 - *Teme sastanaka*: Usklađivanje slanja mail-a s novim uređenjem sastanka
 
 ### 10.sastanak
