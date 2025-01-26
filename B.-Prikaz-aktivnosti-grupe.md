@@ -70,10 +70,10 @@
 
 | Aktivnost                     | Borna Kučić | Petar Rihtarec | Ema Bradić | Dorotea Požega | Borna Elez | Nikola Špehar | Nina Čakija |
 |-------------------------------|-------------|----------------|------------|----------------|------------|---------------|-------------|
-| Priprema i istraživanje za rad|     16       |         14      |       15   |       12       |     3      |      6         |     10      |
+| Priprema i istraživanje za rad|     16       |         14      |       15   |       12       |     3      |      12         |     10      |
 | Upravljanje projektom         |             |                |            |                |            |               |     18      |
 | Opis projektnog zadatka       |             |                |            |                |     4      |               |             |
-| Funkcionalni zahtjevi         |             |                |       1    |        5       |     2       |      1         |             |
+| Funkcionalni zahtjevi         |             |                |       1    |        5       |     2       |      5         |             |
 | Opis pojedinih obrazaca       |             |                |            |                |     3      |         2      |             |
 | Dijagram obrazaca             |             |                |            |                |     3     |               |             |
 | Sekvencijski dijagrami        |             |                |            |                |     3      |         1.5      |             |
@@ -92,11 +92,11 @@
 | Dnevnik sastajanja            |             |                |            |         1      |        2    |               |      2      |
 | Zaključak i budući rad        |             |                |            |                |            |               |             |
 | Popis literature              |             |                |            |                |         1   |               |             |
-| Dizajn aplikacije             |             |                |      6     |       5       |            |      1         |             |
-| Izrada aplikacije             |       22    |       21       |      15      |        20      |           |  8             |      22     |
+| Dizajn aplikacije             |             |                |      6     |       5       |            |      4         |             |
+| Izrada aplikacije             |       22    |       21       |      15      |        20      |           |  13            |      22     |
 | Izrada login stranice         |             |                |            |        5       |            |               |             |
 | Izrada pocetne stranice       |             |                |      4      |                |            |      1         |             |
-| Izrada forme za dodavanje clanova       |             |                |        3     |                |            |       2        |             |
+| Izrada forme za dodavanje clanova       |             |                |        3     |                |            |       4        |             |
 | Izrada baze podataka          |      4       |        2       |            |                |            |               |             |
 | Spajanje s bazom podataka     |      2       |        3       |            |                |            |               |      1      |
 | Izrada prezentacije           |     2        |                |            |                |       3    |               |      1      |
